@@ -1,0 +1,103 @@
+{
+  "course": "Introduction to DMC²: Key Theories and Approaches (StEOP)",
+  "exam_format": {
+    "mcq_count": 20,
+    "open_question_count": 0,
+    "multiple_correct_possible": true,
+    "notes": "4 options (a-d). 1, 2, or 3 correct answers possible. +1 point for correct, -0.5 points for incorrect, min 0 points per question. No detailed memorization of names/dates/citations needed; focus on main ideas and distinguishing correct from incorrect statements."
+  },
+  "lectures": [
+    {
+      "lecture": "Lecture 1",
+      "source_file": "IntroDMC2_Lecture1_Script (1).pdf",
+      "topics": [
+        "Fundamental concepts in media and communication studies: What is (digital) media? What is communication? What is digitalization?"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 2",
+      "source_file": "SoSe26_IntroDMC2_Lecture2_PDF.pdf",
+      "topics": [
+        "Core concepts of data and datafication",
+        "Characteristics of Datafication",
+        "Datafication & Communication"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 4",
+      "source_file": "WiSe2025_Intro DMC2_4_slides only.pdf",
+      "topics": [
+        "Digital citizenship",
+        "Campaigning in a digital era",
+        "High-choice media environment",
+        "Digital media in society and politics"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 5",
+      "source_file": "SoSe2026_Intro_5_Relationships.pdf",
+      "topics": [
+        "Digital media in interpersonal relationships",
+        "Displacement hypothesis",
+        "Social function of social media",
+        "Affordances perspective",
+        "Anonymity",
+        "Parasocial Relationships"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 6",
+      "source_file": "Sitzung6_Individual Consequences_Slidesonly.pdf",
+      "topics": [
+        "Digital media and well-being",
+        "Overload",
+        "Social Comparison",
+        "Digital Violence",
+        "Privacy calculus vs. Privacy paradox"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 7",
+      "source_file": "WiSe2026_IntroDMC2_Lecture7.pdf",
+      "topics": [
+        "Digital media literacy",
+        "Regulation (GDPR, DSA, AI Act)",
+        "Platform Governance"
+      ],
+      "missing": false
+    }
+  ],
+  "readings": [
+    {
+      "lecture": "Lecture 5",
+      "source_file": "Suler - 2004 - The Online Disinhibition Effect.pdf",
+      "topics": [
+        "Online Disinhibition Effect",
+        "Benign vs. Toxic Disinhibition",
+        "Dissociative Anonymity",
+        "Invisibility",
+        "Asynchronicity",
+        "Solipsistic Introjection",
+        "Dissociative Imagination",
+        "Minimization of Status and Authority"
+      ],
+      "missing": false
+    },
+    {
+      "lecture": "Lecture 6",
+      "source_file": "Raney et al (2020) Living Well with Media in the Digital Age.pdf",
+      "topics": [
+        "Digital Flourishing",
+        "Mindful Media Use",
+        "Self-regulation",
+        "Hedonic vs. Eudaimonic well-being"
+      ],
+      "missing": false
+    }
+  ]
+}

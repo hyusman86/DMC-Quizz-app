@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMC² Exam Prep Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="home-btn" style="cursor: pointer;" title="Click to go home">🏠 DMC² Exam Preparation Quiz</h1>
+        <p>Course: Introduction to DMC²: Key Theories and Approaches (StEOP)</p>
+    </header>
+
+    <main>
+        <div id="controls" class="card">
+            <h2>Settings & Filters</h2>
+            <div class="filters">
+                <label>
+                    Mode:
+                    <select id="mode-select">
+                        <option value="practice">Practice Mode</option>
+                        <option value="exam">Exam Mode</option>
+                        <option value="review">Mistake Review Mode</option>
+                    </select>
+                </label>
+                <label>
+                    Lecture:
+                    <select id="lecture-filter">
+                        <option value="all">All</option>
+                        <option value="Lecture 1">Lecture 1</option>
+                        <option value="Lecture 2">Lecture 2</option>
+                        <option value="Lecture 4">Lecture 4</option>
+                        <option value="Lecture 5">Lecture 5</option>
+                        <option value="Lecture 5 Reading">Lecture 5 Reading</option>
+                        <option value="Lecture 6">Lecture 6</option>
+                        <option value="Lecture 6 Reading">Lecture 6 Reading</option>
+                        <option value="Lecture 7">Lecture 7</option>
+                    </select>
+                </label>
+                <label>
+                    Difficulty:
+                    <select id="difficulty-filter">
+                        <option value="all">All</option>
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </label>
+            </div>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+
+        <div id="quiz-container" class="card hidden">
+            <div id="progress-bar">Question <span id="current-q-num">1</span> of <span id="total-q-num">10</span></div>
+            <div id="question-header">
+                <span id="q-lecture" class="badge"></span>
+                <span id="q-topic" class="badge"></span>
+                <span id="q-difficulty" class="badge"></span>
+            </div>
+            
+            <h3 id="question-text"></h3>
+            <p id="multi-select-hint" class="hint"></p>
+
+            <form id="options-form"></form>
+
+            <div class="actions">
+                <button id="prev-btn" class="nav-btn">← Previous</button>
+                <button id="submit-btn">Submit Answer</button>
+                <button id="next-btn" class="hidden">Next →</button>
+                <button id="reset-btn" class="reset-btn">🔄 Reset Quiz</button>
+            </div>
+
+            <div id="feedback-container" class="hidden">
+                <h4 id="feedback-title"></h4>
+                <p id="feedback-explanation"></p>
+                <div class="source-info">
+                    <strong>Source:</strong> <span id="source-file"></span> (Page <span id="source-page"></span>)
+                </div>
+            </div>
+        </div>
+
+        <div id="results-container" class="card hidden">
+            <h2>Quiz Completed!</h2>
+            <div id="score-display"></div>
+            <p>Your mistakes have been saved. You can review them in Mistake Review Mode.</p>
+            <button id="restart-btn">Back to Menu</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

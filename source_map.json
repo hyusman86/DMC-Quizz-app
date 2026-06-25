@@ -1,0 +1,66 @@
+[
+  {
+    "lecture": "Lecture 1",
+    "topic": "Fundamental concepts in media and communication studies",
+    "subtopics": ["What is (digital) media?", "What is communication?", "What is digitalization?"],
+    "source_file": "IntroDMC2_Lecture1_Script (1).pdf",
+    "source_type": "lecture_slide",
+    "pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  },
+  {
+    "lecture": "Lecture 2",
+    "topic": "Datafication – origins and consequences",
+    "subtopics": ["Core concepts of data and datafication", "Characteristics of Datafication", "Datafication & Communication"],
+    "source_file": "SoSe26_IntroDMC2_Lecture2_PDF.pdf",
+    "source_type": "lecture_slide",
+    "pages": [7, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  },
+  {
+    "lecture": "Lecture 4",
+    "topic": "Ethics, Societal consequences of DMC2",
+    "subtopics": ["Digital citizenship", "Campaigning in a digital era", "High-choice media environment", "Mis- and Disinformation"],
+    "source_file": "WiSe2025_Intro DMC2_4_slides only.pdf",
+    "source_type": "lecture_slide",
+    "pages": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59]
+  },
+  {
+    "lecture": "Lecture 5",
+    "topic": "Interpersonal consequences of DMC2",
+    "subtopics": ["POPC", "Displacement hypothesis", "Social Media as Social News/Archive/Capital", "Affordances", "Anonymity"],
+    "source_file": "SoSe2026_Intro_5_Relationships.pdf",
+    "source_type": "lecture_slide",
+    "pages": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60]
+  },
+  {
+    "lecture": "Lecture 5 Reading",
+    "topic": "The Online Disinhibition Effect",
+    "subtopics": ["Benign vs. Toxic Disinhibition", "Dissociative Anonymity", "Invisibility", "Asynchronicity", "Solipsistic Introjection", "Dissociative Imagination", "Minimization of Status and Authority"],
+    "source_file": "Suler - 2004 - The Online Disinhibition Effect.pdf",
+    "source_type": "reading",
+    "pages": [1, 2, 3, 4, 5, 6]
+  },
+  {
+    "lecture": "Lecture 6",
+    "topic": "Individual consequences of DMC2",
+    "subtopics": ["Well-being", "Overload", "Social Comparison", "Digital Violence", "Privacy calculus vs. Privacy paradox"],
+    "source_file": "Sitzung6_Individual Consequences_Slidesonly.pdf",
+    "source_type": "lecture_slide",
+    "pages": [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76]
+  },
+  {
+    "lecture": "Lecture 6 Reading",
+    "topic": "Living Well with Media in the Digital Age",
+    "subtopics": ["Digital Flourishing", "Mindful Media Use", "Self-regulation", "Hedonic vs. Eudaimonic well-being"],
+    "source_file": "Raney et al (2020) Living Well with Media in the Digital Age.pdf",
+    "source_type": "reading",
+    "pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  },
+  {
+    "lecture": "Lecture 7",
+    "topic": "Solutions – from policy to literacy",
+    "subtopics": ["Digital media literacy", "Regulation (GDPR, DSA, AI Act)", "Platform Governance"],
+    "source_file": "WiSe2026_IntroDMC2_Lecture7.pdf",
+    "source_type": "lecture_slide",
+    "pages": [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+  }
+]
